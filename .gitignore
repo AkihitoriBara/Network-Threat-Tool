@@ -1,0 +1,12 @@
+# Python bytecode (auto-generated)
+__pycache__/
+*.py[cod]
+
+# Virtual Environments (if you created one)
+venv/
+.venv/
+env/
+
+# OS specific files
+.DS_Store
+Thumbs.db
